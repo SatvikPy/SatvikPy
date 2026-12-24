@@ -6,7 +6,6 @@ Software Engineer
 
 Software Engineer with a strong foundation in data structures and algorithms and a passion for building efficient, scalable, and reliable applications. Experienced in designing, developing, and optimizing software across the full development lifecycle using modern programming languages and frameworks. Solved 200+ problems on LeetCode and enjoy tackling complex problems and improving system performance. Eager to learn, collaborate, and contribute to impactful and innovative technology solutions.
 
-* 🌍  I'm based in Delhi NCR, India
 * ✉️  You can contact me at [satviksharma.bpl@gmail.com](mailto:satviksharma.bpl@gmail.com)
 * 💬  Fueled by caffeine, allergic to downtime, and fluently speaking in production hotfixes.
 
